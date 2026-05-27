@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Об авторе/проекте| Чайный путеводитель</title>
+    <link rel="stylesheet" href="style_for_author.css">
+    <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+    <header>
+        <nav class="header-nav">
+            <div class="nav-left">
+                <div class="nav-buttons">
+                    <a href="index.html" class="nav-btn">Главная</a>
+                    <a href="faq.html" class="nav-btn">FAQ</a>
+                    <a href="types.html" class="nav-btn">Виды и сорта чая</a>
+                    <a href="recomendations.html" class="nav-btn">Как выбирать и заваривать чай</a>
+                </div>
+            </div>
+    
+            <div class="nav-center">
+                <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">Тёмная тема</button>
+            </div>
+    
+            <!-- Право: контакты -->
+            <div class="nav-right">
+                <div class="contacts-block">
+                    <div class="contacts-info">
+                        <h3 class="contacts-title">Контакты</h3>
+                        <p class="contact-phone">+7 777 777 77 77</p>
+                        <p class="contact-email">Tea_guide@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="whatsapp.svg" width="20" alt="whatsapp">
+                            <span>Whatsapp</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="telegram.svg" width="20" alt="telegram">
+                            <span>Telegram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="instagram.svg" width="20" alt="instagram">
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Об авторе /проекте</h1>
+        <p>Сайт «Виды чая» создан любителем и исследователем чая с целью познакомить широкую аудиторию с многообразием чайных сортов и традициями чаепития.</p>
+        <h2>Цели проекта:</h2>
+        <ul>
+            <li>дать новичкам понятную информацию о чае;</li>
+            <li>помочь выбрать подходящий сорт;</li>
+            <li>научить правильно заваривать и хранить чай;</li>
+            <li>популяризировать культуру чаепития.</li>
+        </ul>
+        <img class="cat-image" src="cat_is_tea.jpg" width="220" alt="кот чай">
+        <p>Автор делится проверенными знаниями и личным опытом, чтобы сделать знакомство с чаем простым и приятным.</p>
+        <div class="cta-block">
+            <p>Хотите узнать больше или предложить тему для статьи? Свяжитесь с нами через раздел <a href="contact.html">«Контакты»!</a></p>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-card">
+                <h4>Об авторе/проекте</h4>
+                <p>Сайт «Виды чая» создан любителем и исследователем чая с целью познакомить широкую аудиторию с многообразием чайных сортов и традициями чаепития.</p>
+                <a href="about_author2.html"><button class="footer-btn">Узнать больше</button></a>
+            </div>
+            
+            <div class="footer-card">
+                <h4>Полезные инструменты</h4>
+                <ul>
+                    <li><a href="table.html">Таблица заваривания</a></li>
+                    <li><a href="tea_dictionary.html">Чайный словарь</a></li>
+                    <li><a href="tea_calculator.html">Калькулятор чая</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy;Гаузина В.Н., 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

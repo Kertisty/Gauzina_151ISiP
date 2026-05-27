@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Как выбирать и заваривать чай | Чайный путеводитель</title>
+
+    <link rel="stylesheet" href="style_for_recomendations.css">
+
+    <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+    </script>    
+</head>
+
+<body>
+    <header>
+        <nav class="header-nav">
+            <div class="nav-left">
+                <div class="nav-buttons">
+                    <a href="index.html" class="nav-btn">Главная</a>
+                    <a href="faq.html" class="nav-btn">FAQ</a>
+                    <a href="types.html" class="nav-btn">Виды и сорта чая</a>
+                    <a href="recomendations.html" class="nav-btn">Как выбирать и заваривать чай</a>
+                </div>
+            </div>
+            <div class="nav-center">
+                <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">Тёмная тема</button>
+            </div>
+            <div class="nav-right">
+                <div class="contacts-block">
+                    <div class="contacts-info">
+                        <h3 class="contacts-title">Контакты</h3>
+                        <p class="contact-phone">+7 777 777 77 77</p>
+                        <p class="contact-email">Tea_guide@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="whatsapp.svg" width="20" alt="whatsapp">
+                            <span>Whatsapp</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="telegram.svg" width="20" alt="telegram">
+                            <span>Telegram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="instagram.svg" width="20" alt="instagram">
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+        <main>
+        <div class="content-block intro-block">
+            <div class="block-content">
+                <h1>Как выбирать и заваривать чай</h1>
+                <p>Практические советы, которые помогут выбрать качественный чай и правильно его приготовить.</p>
+            </div>
+            <img class="block-image" src="cat.jpg" alt="кот и чай">
+        </div>
+        <div class="content-block choose-block">
+            <img class="block-image" src="purple_tea.jpg" alt="фиолетовый чай">
+            <div class="block-content">
+                <h2>Выбор чая:</h2>
+                <ul>
+                    <li>оцените аромат — он должен быть чистым и характерным для сорта;</li>
+                    <li>проверьте целостность листьев — цельные дают лучший вкус;</li>
+                    <li>обратите внимание на цвет — он должен соответствовать виду чая;</li>
+                    <li>подберите сорт по вкусу: нежный (белый, жёлтый), свежий (зелёный), насыщенный (улун, чёрный), глубокий (пуэр).</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-block brew-block">
+            <div class="block-content">
+                <h2>Заваривание:</h2>
+                <ul>
+                    <li>выбирайте подходящую посуду: гайвань, чайник из глины или стекла, типот;</li>
+                    <li>следуйте классической последовательности действий для чайной церемонии;</li>
+                    <li>используйте воду нужной температуры и соблюдайте время настаивания (подробности — в таблице по видам чая).</li>
+                </ul>
+                <a href="table.html" class="brew-button">Таблица заваривания</a>
+            </div>
+            <img class="block-image" src="tea_brew.jpg" alt="Заваривание">
+        </div>
+        <div class="content-block storage-block">
+            <img class="block-image" src="tea_storage.jpg" alt="Хранение">
+            <div class="block-content">
+                <h2>Хранение:</h2>
+                <ul>
+                    <li>держите чай в сухом, тёмном месте, вдали от резких запахов;</li>
+                    <li>используйте герметичные контейнеры или оригинальную упаковку;</li>
+                    <li>учитывайте сроки годности: зелёные и белые чаи — до 1 года, чёрные и пуэры — дольше.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-block footer-block">
+            <div class="block-content">
+                <p>Подробнее про каждый сорт можете прочитать в разделе <a href="types.html" class="purple-link">«виды и сорта чая»!</a></p>
+            </div>
+            <img class="block-image" src="cat_n_tea.jpg" alt="кот пьёт чай">
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-card">
+                <h4>Об авторе/проекте</h4>
+                <p>Сайт «Виды чая» создан любителем и исследователем чая с целью познакомить широкую аудиторию с многообразием чайных сортов и традициями чаепития.</p>
+                <a href="about_author2.html"><button class="footer-btn">Узнать больше</button></a>
+            </div>
+            
+            <div class="footer-card">
+                <h4>Полезные инструменты</h4>
+                <ul>
+                    <li><a href="table.html">Таблица заваривания</a></li>
+                    <li><a href="tea_dictionary.html">Чайный словарь</a></li>
+                    <li><a href="tea_calculator.html">Калькулятор чая</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy;Гаузина В.Н., 2026</p>
+    </footer>
+
+    <script src="script_for_recomendations.js"></script>
+</body>

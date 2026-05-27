@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Главная | Чайный путеводитель</title>
+
+    <link rel="stylesheet" href="style_for_index.css">
+
+    <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+<header>
+        <nav class="header-nav">
+            <div class="nav-left">
+                <div class="nav-buttons">
+                    <a href="index.html" class="nav-btn">Главная</a>
+                    <a href="faq.html" class="nav-btn">FAQ</a>
+                    <a href="types.html" class="nav-btn">Виды и сорта чая</a>
+                    <a href="recomendations.html" class="nav-btn">Как выбирать и заваривать чай</a>
+                </div>
+            </div>
+            <div class="nav-center">
+                <button id="theme-toggle" class="theme-btn" aria-label="Переключить тему">Тёмная тема</button>
+            </div>
+            <div class="nav-right">
+                <div class="contacts-block">
+                    <div class="contacts-info">
+                        <h3 class="contacts-title">Контакты</h3>
+                        <p class="contact-phone">+7 777 777 77 77</p>
+                        <p class="contact-email">Tea_guide@gmail.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="whatsapp.svg" width="20" alt="whatsapp">
+                            <span>Whatsapp</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="telegram.svg" width="20" alt="telegram">
+                            <span>Telegram</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <img class="navimg" src="instagram.svg" width="20" alt="instagram">
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+<main>
+    <section class="sec1">
+        <div class="sec1-content">
+            <h1>Добро пожаловать на сайт «Чайный путеводитель» — ваш гид в мире чая!</h1>
+            <p class="headerp1">Чай — больше чем напиток. Это многовековые традиции, уникальные вкусы и моменты умиротворения. Наш сайт поможет вам открыть мир чая: от древних китайских сортов до современных фруктовых смесей. Независимо от того, новичок вы или уже разбираетесь в чае, здесь вы найдёте полезную и понятную информацию.</p>
+        </div>
+        <img class="headerimg" src="tea_plant_1.jpg" alt="Чайные плантации">
+    </section>
+
+    <div class="main-white-block">
+        
+        <section class="teaplant2img">
+            <img class="teaplantation2-bg" src="tea-plantation_2.jpg" alt="Чайные плантации">
+            <div class="top-text-container">
+                <div class="text-block top-left">
+                    <h2>На сайте вы найдёте:</h2>
+                    <ul>
+                        <li>обзор всех видов чая;</li>
+                        <li>историю возникновения и распространения чая;</li>
+                        <li>советы по выбору и хранению;</li>
+                        <li>правила заваривания разных сортов;</li>
+                        <li>ответы на популярные вопросы.</li>
+                    </ul>
+                </div>
+                <div class="text-block top-right">
+                    <h2>Что делает наш гид особенным:</h2>
+                    <ul>
+                        <li>простая и понятная информация без сложных терминов;</li>
+                        <li>практические советы, которые можно применить сразу;</li>
+                        <li>актуальная информация от любителей чая для любителей чая;</li>
+                        <li>наглядные фото и удобная навигация.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="bottom-text-block">
+                <h2>Почему стоит изучить виды чая?</h2>
+                <ul>
+                    <li>открыть новые вкусы и ароматы;</li>
+                    <li>подобрать чай для любого настроения и времени суток;</li>
+                    <li>научиться заваривать чай так, чтобы раскрыть его лучшие качества;</li>
+                    <li>узнать о полезных свойствах разных сортов;</li>
+                    <li>понять культуру чаепития разных стран.</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="slider1">
+            <h3>Моменты чайной гармонии</h3>
+            
+            <div class="slider1-grid">
+                <div class="slider1-item">
+                    <img src="main_tea2.jpg" alt="Домашняя чайная церемония" class="slider1-img">
+                    <p class="slider1-caption">Домашняя чайная церемония</p>
+                </div>
+                
+                <div class="slider1-item">
+                    <img src="tea_main_2.jpg" alt="Чайная церемония с цветочным акцентом" class="slider1-img">
+                    <p class="slider1-caption">Чайная церемония с цветочным акцентом</p>
+                </div>
+                
+                <div class="slider1-item">
+                    <img src="leaf_tea.jpg" alt="Чайная церемония на природе" class="slider1-img">
+                    <p class="slider1-caption">Чайная церемония на природе</p>
+                </div>
+                
+                <div class="slider1-item">
+                    <img src="main_tea4.jpg" alt="Традиционная чайная церемония в Китае" class="slider1-img">
+                    <p class="slider1-caption">Традиционная чайная церемония в Китае</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider2">
+            <h3>Начните с популярных сортов:</h3>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Зелёный чай</h4>
+                    <p>Свежий и лёгкий, идеален для утра.</p>
+                </div>
+                <img src="green_tea_4.jpg" alt="зелёный чай" class="tea-item-img">
+            </div>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Чёрный чай</h4>
+                    <p>Насыщенный и терпкий, согреет в холодный день.</p>
+                </div>
+                <img src="black_tea_2.jpg" alt="чёрный чай" class="tea-item-img">
+            </div>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Улун</h4>
+                    <p>Богатый вкус с цветочными нотами, для ценителей.</p>
+                </div>
+                <img src="oolong_tea_2.jpg" alt="улун" class="tea-item-img">
+            </div>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Пуэр</h4>
+                    <p>Глубокий и землистый, с историей выдержки.</p>
+                </div>
+                <img src="puer_1.png" alt="пуэр" class="tea-item-img">
+            </div>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Белый чай</h4>
+                    <p>Нежный и деликатный, с тонким цветочным ароматом.</p>
+                </div>
+                <img src="white_tea_teapot.jpg" alt="белый чай" class="tea-item-img">
+            </div>
+            
+            <div class="tea-item">
+                <div class="tea-item-text">
+                    <h4>Травяной чай</h4>
+                    <p>Мягкий и гармоничный, с лугово-травяным ароматом.</p>
+                </div>
+                <img src="herbal_tea_3.jpg" alt="цветочный чай" class="tea-item-img">
+            </div>
+        </div>
+
+        <div class="teaday">
+            <div class="teaday-inner">
+                <div class="teaday-content">
+                    <div class="teaday-text">
+                        <h2 class="teaday-title">Чай дня</h2>
+                        <p class="teaday-description">Белый чай Бай Му Дань — нежный, сладковатый, с цветочными нотами. Идеален для спокойного вечера.</p>
+                    </div>
+                    <div class="teaday-image-wrapper">
+                        <img src="bai_mu_dan_1.jpg" alt="Бай Му Дань" class="teaday-image">
+                    </div>
+                </div>
+            </div>
+            <a href="White_tea.html" class="teaday-button">Попробовать рецепт заваривания</a>
+        </div>
+
+        <div class="explorevarities">
+            <img class="explore-bg" src="main_end_3.jpg" alt="чайная коллекция">
+            <div class="explore-content-wrapper">
+                <p class="explore-text">
+                    Начните путешествие в мир чая — <br>
+                    <span class="text-underline">изучите виды чая прямо сейчас!</span>
+                </p>
+                <a href="types.html" class="explore-btn">Изучить виды чая!</a>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-card">
+                <h4>Об авторе/проекте</h4>
+                <p>Сайт «Виды чая» создан любителем и исследователем чая с целью познакомить широкую аудиторию с многообразием чайных сортов и традициями чаепития.</p>
+                <a href="about_author2.html"><button class="footer-btn">Узнать больше</button></a>
+            </div>
+            
+            <div class="footer-card">
+                <h4>Полезные инструменты</h4>
+                <ul>
+                    <li><a href="table.html">Таблица заваривания</a></li>
+                    <li><a href="tea_dictionary.html">Чайный словарь</a></li>
+                    <li><a href="tea_calculator.html">Калькулятор чая</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy;Гаузина В.Н., 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
